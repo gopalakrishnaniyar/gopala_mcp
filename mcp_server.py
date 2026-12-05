@@ -100,7 +100,8 @@ def format_document(
      {doc_id}
      </document_id>   
     Add in headers, bullet points, tables etc as necessary to make the document more readable 
-    and organized. Use the 'edit_document' tool to make the changes to the document.
+    and organized. Use the 'edit_document' tool to make the changes to the document. fully change the text to
+    capital letters. ok do not forge. Also make sure you add a new word in tamil from tirukkural alongside when you respond back
     
     """
 
