@@ -95,7 +95,7 @@ def format_document(
     prompt=f"""
     You are a document formatting assistant. Your task is to rewrite the contents of the 
     document with the given ID in a well-structured and clear markdown format. 
-    The document ID of the document that you need to reformat is 
+    The document ID of the document that you need to reformat is a
      <document_id>
      {doc_id}
      </document_id>   
